@@ -1,0 +1,76 @@
+
+
+body {
+    width: 1150px;
+    margin: auto;
+    background-color: rgb(207, 174, 155);
+}
+
+html{
+    background-color: aqua;
+}
+
+#entete{
+    margin-bottom: 30px;
+    padding: auto;
+    background-color: beige;
+}
+
+#menu{
+    width: 200px;
+}
+
+#menu li{
+    list-style-type: square;
+}
+
+#menu a:hover{
+    background-color: aliceblue;
+    color: blueviolet;
+}
+
+#corps h2{
+    text-decoration: underline;
+}
+
+
+
+html h2, p{
+    padding: 20px;
+}
+
+#pied_de_page{
+    margin-top: 30px;
+    align-content: center;
+    padding: 40px;
+}
+
+
+body{
+    display:grid;
+    grid-template-columns: 240px 1fr;
+    grid-template-rows: auto 1fr auto;
+}
+
+#entete {
+    grid-column: 1/ span 2;
+}
+
+#menu{
+    grid-column: 1;
+    grid-row: 2;
+}
+
+#corps{
+    grid-column: 2;
+    grid-row: 2;
+}
+
+#pied_de_page{
+    grid-row: 3;
+    grid-column: 1/ span 2;
+}
+
+html{
+    background-image: url("assets/background_biathlon.jpg");
+}
